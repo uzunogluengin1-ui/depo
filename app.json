@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "Motivasyon Bildirim",
+    "slug": "motivasyon-bildirim",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "android": {
+      "package": "com.example.motivasyonbildirim",
+      "permissions": [
+        "NOTIFICATIONS"
+      ]
+    }
+  }
+}
